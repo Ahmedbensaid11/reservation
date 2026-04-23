@@ -1,0 +1,28 @@
+<form [formGroup]="reservationForm" (ngSubmit)="onSave()">
+    <div>
+        <label for="guestName">Guest Name:</label>
+        <input id="guestName" type="text" formControlName="guestName">
+    </div>
+    
+    <div>
+        <label for="guestEmail">Guest Email:</label>
+        <input id="guestEmail" type="email" formControlName="guestEmail">
+    </div>
+    
+    <div>
+        <label for="roomNumber">Room Number:</label>
+        <input id="roomNumber" type="text" formControlName="roomNumber">
+    </div>
+    
+    <div>
+        <label for="checkInDate">Check-In Date:</label>
+        <input id="checkInDate" type="date" formControlName="checkInDate">
+    </div>
+    
+    <div>
+        <label for="checkOutDate">Check-Out Date:</label>
+        <input id="checkOutDate" type="date" formControlName="checkOutDate">
+    </div>
+    
+    <button type="submit">Save Reservation</button>
+</form>

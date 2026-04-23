@@ -1,0 +1,12 @@
+<div>
+  <h2>Reservation List</h2>
+  <ul>
+    <li *ngFor="let res of reservations">
+      Gest: {{res.guestName}}<br>
+      Email: {{res.guestEmail}}<br>
+      Room no.: {{res.roomNumber}}<br>
+      Check-In:{{res.checkInDate}}
+      Check-Out:{{res.checkOutDate}}
+    </li>
+  </ul>
+</div>
